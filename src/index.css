@@ -1,0 +1,50 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 48 14% 96%;
+    --foreground: 215 16% 12%;
+    --card: 0 0% 100%;
+    --card-foreground: 215 16% 12%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 215 16% 12%;
+    --primary: 213 14% 13%;
+    --primary-foreground: 48 14% 97%;
+    --secondary: 45 8% 91%;
+    --secondary-foreground: 213 14% 13%;
+    --muted: 45 8% 91%;
+    --muted-foreground: 215 10% 40%;
+    --accent: 40 90% 48%;
+    --accent-foreground: 213 14% 13%;
+    --destructive: 9 60% 47%;
+    --destructive-foreground: 48 14% 97%;
+    --border: 45 10% 86%;
+    --input: 45 10% 86%;
+    --ring: 40 90% 48%;
+    --radius: 0.5rem;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground font-body;
+    font-feature-settings: "tnum";
+  }
+  h1, h2, h3, h4, .font-display {
+    font-family: 'Oswald', ui-sans-serif, system-ui, sans-serif;
+    letter-spacing: 0.01em;
+  }
+}
+
+@layer utilities {
+  .num {
+    font-family: 'JetBrains Mono', ui-monospace, monospace;
+    font-feature-settings: "tnum";
+  }
+}
+
